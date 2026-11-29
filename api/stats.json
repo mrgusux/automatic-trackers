@@ -1,12 +1,12 @@
 {
   "version": "1.1",
-  "updated_at": "2026-11-28T19:51:43+00:00",
-  "total": 1286,
+  "updated_at": "2026-11-29T06:57:24+00:00",
+  "total": 1285,
   "sources": 44,
   "success_rate": "100.00%",
   "blacklist_removed": 230,
   "protocols": {
-    "udp": 439,
+    "udp": 438,
     "https": 233,
     "http": 603,
     "ws": 11
