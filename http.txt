@@ -112,6 +112,8 @@ http://211.20.122.47:6969/announce
 http://211.22.29.93/announce
 http://211.75.205.187:6969/announce
 http://211.75.205.188:6969/announce
+http://211.75.205.188:80/announce
+http://211.75.210.221:6969/announce
 http://211.75.210.221:80/announce
 http://211.75.29.254:6969/announce
 http://212.6.3.67/announce
@@ -191,6 +193,7 @@ http://75.127.14.224:2710/announce
 http://79.137.198.96:6969/announce
 http://80.246.243.18:6969/announce
 http://81.200.2.231/announce
+http://82.192.67.238:6969/announce
 http://83.31.190.19:6969/announce
 http://83.31.191.97:6969/announce
 http://83.31.199.157:6969/announce
