@@ -36,6 +36,7 @@ udp://177.112.215.226:6969/announce
 udp://178.170.48.154:1337/announce
 udp://178.239.19.29:80/announce
 udp://178.33.73.26:2710/announce
+udp://179.118.133.24:6969/announce
 udp://182.176.139.129:6969/announce
 udp://184.174.97.26:6969/announce
 udp://185.102.219.163:6969/announce
@@ -53,6 +54,7 @@ udp://190.22.53.145:1337/announce
 udp://191.101.229.236:1337/announce
 udp://192.95.46.115:6969/announce
 udp://192.99.100.68:6969/announce
+udp://193.218.118.90:1337/announce
 udp://193.37.214.12:6969/announce
 udp://194.106.216.222:80/announce
 udp://194.169.160.46:1212/announce
@@ -64,11 +66,14 @@ udp://1c.premierzal.ru:6969/announce
 udp://207.241.226.111:6969/announce
 udp://207.241.231.226:6969/announce
 udp://208.67.16.113:8000/announce
+udp://208.83.20.20:6969/announce
 udp://209.126.11.233:6969/announce
 udp://209.141.59.16:6969/announce
 udp://209.141.59.25:6969/announce
+udp://211.75.205.187:80/announce
 udp://211.75.205.188:6969/announce
 udp://211.75.205.188:80/announce
+udp://211.75.210.221:6969/announce
 udp://211.75.29.254:6969/announce
 udp://212.42.38.197:6969/announce
 udp://213.163.67.56:1337/announce
@@ -115,6 +120,7 @@ udp://65.109.28.17:6969/announce
 udp://65.109.28.33:6969/announce
 udp://6ahddutb1ucc3cp.ru:6969/announce
 udp://74.119.149.136:6969/announce
+udp://74.81.245.60:2010/announce
 udp://74.82.52.209:6969/announce
 udp://82.65.115.10:6969/announce
 udp://83.102.180.21:80/announce
