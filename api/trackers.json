@@ -1,7 +1,7 @@
 {
   "version": "1.1",
-  "generated": "2026-12-17T12:46:14+00:00",
-  "total": 1298,
+  "generated": "2026-12-17T21:56:22+00:00",
+  "total": 1297,
   "trackers": [
     "udp://103.122.21.50:6969/announce",
     "udp://103.27.158.117:1914/announce",
@@ -1299,7 +1299,6 @@
     "wss://tracker.magnetoo.io/announce",
     "wss://tracker.openwebtorrent.com/announce",
     "wss://tracker.openwebtorrent.com:443",
-    "wss://tracker.openwebtorrent.com:443/announce",
-    "wss://tracker.webtorrent.dev:443"
+    "wss://tracker.openwebtorrent.com:443/announce"
   ]
 }
