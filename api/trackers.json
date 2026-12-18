@@ -1,7 +1,7 @@
 {
   "version": "1.1",
-  "generated": "2026-12-18T12:24:46+00:00",
-  "total": 1297,
+  "generated": "2026-12-18T21:48:24+00:00",
+  "total": 1295,
   "trackers": [
     "udp://103.122.21.50:6969/announce",
     "udp://103.27.158.117:1914/announce",
@@ -362,7 +362,6 @@
     "udp://tracker.kuroy.me:5944/announce",
     "udp://tracker.leechers-paradise.org:6969/announce",
     "udp://tracker.lelux.fi:6969/announce",
-    "udp://tracker.linvk.com:6969/announce",
     "udp://tracker.mg64.net:2710/announce",
     "udp://tracker.mg64.net:6969/announce",
     "udp://tracker.monitorit4.me:6969/announce",
@@ -603,7 +602,6 @@
     "https://tracker.lilithraws.cf/announce",
     "https://tracker.lilithraws.org/announce",
     "https://tracker.lilithraws.org:443/announce",
-    "https://tracker.linvk.com:443/announce",
     "https://tracker.logirl.moe/announce",
     "https://tracker.logirl.moe:443/announce",
     "https://tracker.loli.co.nz/announce",
