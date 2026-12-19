@@ -1,7 +1,7 @@
 {
   "version": "1.1",
-  "generated": "2026-12-19T11:47:50+00:00",
-  "total": 1290,
+  "generated": "2026-12-19T16:52:09+00:00",
+  "total": 1289,
   "trackers": [
     "udp://103.122.21.50:6969/announce",
     "udp://103.27.158.117:1914/announce",
@@ -422,7 +422,6 @@
     "udp://ttk2.nbaonlineservice.com:6969/announce",
     "udp://uabits.today:6990/announce",
     "udp://udp-tracker.adgk.net:6969/announce",
-    "udp://udp.tracker.linvk.com:6969/announce",
     "udp://udp1.torrust-tracker-demo.com:6969/announce",
     "udp://uploads.gamecoast.net:6969/announce",
     "udp://v1046920.hosted-by-vdsina.ru:6969/announce",
