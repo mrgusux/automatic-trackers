@@ -1,7 +1,7 @@
 {
   "version": "1.1",
-  "generated": "2026-12-23T13:30:03+00:00",
-  "total": 1294,
+  "generated": "2026-12-23T22:46:02+00:00",
+  "total": 1293,
   "trackers": [
     "udp://103.122.21.50:6969/announce",
     "udp://103.27.158.117:1914/announce",
@@ -190,7 +190,6 @@
     "udp://download.nerocloud.me:6969/announce",
     "udp://ds32244.seedhost.eu:6969/announce",
     "udp://eddie4.nl:6969/announce",
-    "udp://edgev.duckdns.org:6969/announce",
     "udp://elementsbrowser.com:6969/announce",
     "udp://epider.me:6969/announce",
     "udp://evan.im:6969/announce",
