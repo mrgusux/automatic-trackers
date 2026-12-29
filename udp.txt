@@ -14,9 +14,9 @@ udp://128.199.70.66:5944/announce
 udp://135.125.106.92:6969/announce
 udp://135.125.198.235:1984/announce
 udp://135.125.236.64:6969/announce
+udp://137.131.42.163:6969/announce
 udp://138.186.10.167:1337/announce
 udp://143.20.154.228:42069/announce
-udp://143.20.154.229:42069/announce
 udp://144.91.88.22:6969/announce
 udp://148.251.53.72:6969/announce
 udp://149.106.106.25:443/announce
@@ -53,7 +53,6 @@ udp://188.165.253.109:1337/announce
 udp://190.22.55.99:1337/announce
 udp://191.101.229.236:1337/announce
 udp://192.95.46.115:6969/announce
-udp://192.99.100.68:6969/announce
 udp://193.218.118.90:1337/announce
 udp://193.37.214.12:6969/announce
 udp://194.106.216.222:80/announce
@@ -70,7 +69,7 @@ udp://209.126.11.233:6969/announce
 udp://209.141.59.16:6969/announce
 udp://209.141.59.25:6969/announce
 udp://211.75.205.187:80/announce
-udp://211.75.205.188:6969/announce
+udp://211.75.210.221:6969/announce
 udp://211.75.29.254:6969/announce
 udp://212.42.38.197:6969/announce
 udp://213.163.67.56:1337/announce
@@ -129,7 +128,6 @@ udp://89.234.156.205:451/announce
 udp://89.234.156.205:80/announce
 udp://89.36.216.8:6969/announce
 udp://91.211.5.21:6969/announce
-udp://91.216.110.53:451/announce
 udp://91.218.230.81:6969/announce
 udp://93.104.214.40:6969/announce
 udp://93.158.213.92:1337/announce
