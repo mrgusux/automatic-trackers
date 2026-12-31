@@ -1,7 +1,7 @@
 {
   "version": "1.1",
-  "generated": "2026-12-30T23:49:39+00:00",
-  "total": 1301,
+  "generated": "2026-12-31T05:55:00+00:00",
+  "total": 1302,
   "trackers": [
     "udp://100.53.183.248:810/announce",
     "udp://103.122.21.50:6969/announce",
@@ -395,6 +395,7 @@
     "udp://tracker.skyts.net:6969/announce",
     "udp://tracker.srv00.com:6969/announce",
     "udp://tracker.startwork.cv:1337/announce",
+    "udp://tracker.swarm.vrma.dev:6969/announce",
     "udp://tracker.swateam.org.uk:2710/announce",
     "udp://tracker.sylphix.com:6969/announce",
     "udp://tracker.t-rb.org:6969/announce",
