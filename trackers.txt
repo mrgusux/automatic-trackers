@@ -985,6 +985,7 @@ http://explodie.org:6969/announce
 http://fe.dealclub.de:6969/announce
 http://finbytes.org:80/announce.php
 http://fosstorrents.com:6969/announce
+http://freepbx-saltocasa.ddns.net:19000/announce
 http://frp.v2fy.com:8000/announce
 http://ftp.pet:2710/announce
 http://ftp.pet:6969/announce

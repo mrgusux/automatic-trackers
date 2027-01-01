@@ -1,7 +1,7 @@
 {
   "version": "1.1",
-  "generated": "2026-12-31T23:22:13+00:00",
-  "total": 1306,
+  "generated": "2027-01-01T06:21:06+00:00",
+  "total": 1307,
   "trackers": [
     "udp://100.53.183.248:810/announce",
     "udp://103.122.21.50:6969/announce",
@@ -990,6 +990,7 @@
     "http://fe.dealclub.de:6969/announce",
     "http://finbytes.org:80/announce.php",
     "http://fosstorrents.com:6969/announce",
+    "http://freepbx-saltocasa.ddns.net:19000/announce",
     "http://frp.v2fy.com:8000/announce",
     "http://ftp.pet:2710/announce",
     "http://ftp.pet:6969/announce",
